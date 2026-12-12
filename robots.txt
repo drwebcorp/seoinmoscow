@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moskva-seo-prodvizhenie.ru/sitemap.xml
