@@ -1,13 +1,11 @@
 # Cloudflare Pages redirects (_redirects)
-# Перенаправление на канонические URL со слешем в конце.
+# Перенаправление старых адресов на канонические URL со слешем.
+# (страницы в подпапках slug/index.html: слеш честный, конфликта 307 нет)
 
-# Статьи: старые адреса (без .html / с .html / без слеша) -> канонический со слешем
+# Статьи: старые корневые .html -> канонический со слешем
 /15-chastnyh-seo-specialistov-moskvy.html  /15-chastnyh-seo-specialistov-moskvy/  301
-/15-chastnyh-seo-specialistov-moskvy  /15-chastnyh-seo-specialistov-moskvy/  301
 /kak-nayti-seo-specialista.html  /kak-nayti-seo-specialista/  301
-/kak-nayti-seo-specialista  /kak-nayti-seo-specialista/  301
 /etapy-seo-prodvizheniya.html  /etapy-seo-prodvizheniya/  301
-/etapy-seo-prodvizheniya  /etapy-seo-prodvizheniya/  301
 
 # Старые пути блога (blog/... -> корневой слайс со слешем)
 /blog/kak-nayti-seo-specialista/  /kak-nayti-seo-specialista/  301
@@ -15,6 +13,5 @@
 /blog/15-chastnyh-seo-specialistov-moskvy/  /15-chastnyh-seo-specialistov-moskvy/  301
 
 # Служебные страницы: без слеша -> со слешем
-/blog /blog/  301
 /consent /consent/  301
 /policy /policy/  301
